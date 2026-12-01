@@ -32,7 +32,7 @@ jobs:
         run: pnpm build
         working-directory: ./web
       - name: Archive Production Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: build
           path: ./web/build
