@@ -28,7 +28,8 @@
   },
   "devDependencies": {
     "@craco/craco": "^7.1.0",
-    "@tailwindcss/postcss": "^4.1.0"
+    "@tailwindcss/postcss": "^4.1.0",
+    "@testing-library/dom": "10"
   },
   "browserslist": {
     "production": [
