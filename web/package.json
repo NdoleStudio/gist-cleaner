@@ -18,7 +18,7 @@
     "react-toastify": "^11.0.5",
     "sass": "^1.107.0",
     "tailwindcss": "^4.3.3",
-    "web-vitals": "^4.2.4"
+    "web-vitals": "^6.2.3"
   },
   "scripts": {
     "start": "craco start",
