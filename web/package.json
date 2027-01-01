@@ -13,7 +13,7 @@
     "pusher-js": "8.6.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router-dom": "^7.18.5",
+    "react-router-dom": "^7.18.8",
     "react-scripts": "5.0.1",
     "react-toastify": "^11.2.0",
     "sass": "^1.107.0",
